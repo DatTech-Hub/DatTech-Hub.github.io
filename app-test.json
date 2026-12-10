@@ -1,6 +1,87 @@
-{ "v": 1, "urgent_below": 0,
-  "links": { "gift": "https://dattech-hub.github.io/gift.html",
-             "facebook": "https://www.facebook.com/profile.php?id=61597319334034",
-             "youtube": "https://www.youtube.com/@DatTech-DIY",
-             "tiktok": "https://www.tiktok.com/@dattech26" },
-  "news": [] }
+{
+  "v": 1,
+  "urgent_below": 0,
+  "links": {
+    "gift": "https://dattech-hub.github.io/gift.html",
+    "facebook": "https://www.facebook.com/profile.php?id=61597319334034",
+    "youtube": "https://www.youtube.com/@DatTech-DIY",
+    "tiktok": "https://www.tiktok.com/@dattech26"
+  },
+  "news": [
+    {
+      "id": "test-n1",
+      "from": "2026-12-10",
+      "to": "2027-01-09",
+      "min_version": 1100,
+      "title": {
+        "en": "N1 Test gift",
+        "vi": "N1 Quà thử"
+      },
+      "body": {
+        "en": "Test news N1: open the gift page.",
+        "vi": "Tin thử N1: mở trang quà."
+      },
+      "url": ""
+    },
+    {
+      "id": "test-n2",
+      "from": "2026-12-10",
+      "to": "2027-01-09",
+      "min_version": 1100,
+      "title": {
+        "en": "N2 Test video",
+        "vi": "N2 Video thử"
+      },
+      "body": {
+        "en": "Test news N2: opens a YouTube link.",
+        "vi": "Tin thử N2: mở link YouTube."
+      },
+      "url": "https://www.youtube.com/shorts/BmBlHEQjj2Q"
+    },
+    {
+      "id": "test-n3",
+      "from": "2026-11-01",
+      "to": "2026-12-01",
+      "min_version": 1100,
+      "title": {
+        "en": "N3 Expired",
+        "vi": "N3 Hết hạn"
+      },
+      "body": {
+        "en": "Test news N3: expired, must not show.",
+        "vi": "Tin thử N3: đã hết hạn, không được hiện."
+      },
+      "url": ""
+    },
+    {
+      "id": "test-n4",
+      "from": "2026-12-10",
+      "to": "2027-01-09",
+      "min_version": 1200,
+      "title": {
+        "en": "N4 Newer app only",
+        "vi": "N4 Chỉ bản mới"
+      },
+      "body": {
+        "en": "Test news N4: needs app 1200, must not show on 1.1.0.",
+        "vi": "Tin thử N4: cần bản 1200, không được hiện trên 1.1.0."
+      },
+      "url": ""
+    },
+    {
+      "id": "test-n5",
+      "from": "2026-12-10",
+      "to": "2027-01-09",
+      "min_version": 1100,
+      "title": {
+        "en": "N5 Blocked link",
+        "vi": "N5 Link bị chặn"
+      },
+      "body": {
+        "en": "Test news N5: link outside the allow list, must open the gift page.",
+        "vi": "Tin thử N5: link ngoài danh sách, phải mở trang quà."
+      },
+      "url": "https://example.com"
+    }
+  ]
+}
