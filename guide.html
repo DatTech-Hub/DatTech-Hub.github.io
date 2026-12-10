@@ -40,6 +40,20 @@ details.fn .body h3 { font-size:14px; margin:10px 0 4px; color:var(--muted); tex
 .video.short { padding-top:0; aspect-ratio:9/16; max-width:300px; }
 .video iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
 footer { margin-top:40px; padding-top:14px; border-top:1px solid var(--line); color:var(--muted); font-size:14px; }
+  /* Brand green theme (app colour #8BC34A / #689F38) */
+:root { --accent:#33691E; --line:#dfe8d4; }
+body { background:linear-gradient(180deg,#558B2F 0%,#7CB342 45%,#8BC34A 100%) fixed; color:#fff; }
+header.site .brand, header.site nav a, main > h1, main > h2, main > p, main > ul, main > p a, main > ul a { color:#fff; }
+.lead, main > .muted, main > p.muted { color:rgba(255,255,255,.88); }
+.card, details.group { color:var(--text); box-shadow:0 6px 18px rgba(0,0,0,.12); border-color:transparent; }
+.card a, details.group a { color:var(--accent); }
+footer { color:rgba(255,255,255,.88); border-top-color:rgba(255,255,255,.35); }
+footer a { color:#fff; }
+button.lang { border-color:rgba(255,255,255,.6); }
+@media (prefers-color-scheme: dark) {
+  :root { --accent:#AED581; --card:#1a2414; --line:#2c3b22; }
+  body { background:linear-gradient(180deg,#1B2A12 0%,#25391A 50%,#2E4A1C 100%) fixed; }
+}
   </style>
 </head>
 <body>
