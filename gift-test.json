@@ -4,5 +4,9 @@
   {"h": "ce5c06ccfaaf85971ab1eb1df00d9e8a74c96f5eb82d0d9b9057310e4225f1b0", "days": 1, "from": "2026-12-10", "to": "2027-01-09"},
   {"h": "516de77d8925f0fbcda6b6c846486c87aba82817fe1b7e2d747fdb102b0984c0", "days": 2, "from": "2026-12-20", "to": "2027-01-20"},
   {"h": "e53cadb301ad61dc5f92e39e25dfa9c7421f6b38fd755c522695ee2ab18cdcb6", "days": 2, "from": "2026-11-01", "to": "2026-12-09"},
-  {"h": "8f9115e543d0062e764df86719a677acfa8963f0091c3312670a1b6e58cf7112", "days": 2, "from": "2026-12-10", "to": "2027-01-09"}
+  {"h": "8f9115e543d0062e764df86719a677acfa8963f0091c3312670a1b6e58cf7112", "days": 2, "from": "2026-12-10", "to": "2027-01-09"},
+  {"h":"97b1314fb74358dcc09ebecf6f6798ba0571e4901e9e070d4e6bdd61b80a1fbb","days":3,"until":"2026-12-20"},
+  {"h":"26a7f05afad62ce0a1e204549fac0604b4480a03867d8f531ca562fba5e68dca","days":3,"until":"2026-12-14"},
+  {"h":"f8ac1dc95ddb9fb32a89025dfed965f61ce0a1314c2161a026c682cb1a40b9d8","days":3,"until":"2026-13-40"},
+  {"h":"723b8e169e06e3010830ccde7bff454f6a760d621b73d05fb24020517ce44699","days":2}
 ] }
