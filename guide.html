@@ -76,12 +76,6 @@ button.lang { border-color:rgba(255,255,255,.6); }
     <p id="startVideos"></p>
   </div>
 
-  <div class="card" id="new-111">
-    <h2 data-t="newTitle">What's new in 1.1.1</h2>
-    <p data-t="newText">A step-by-step guide in the app, save Quick tap as a macro, a foldable Quick tap bar, new Tutorial button, Hindi, Portuguese and Filipino, and many fixes.</p>
-    <div class="video short"><iframe src="https://www.youtube-nocookie.com/embed/-TCHnX25me0" title="What's new in AutoMacro 1.1.1" loading="lazy" allowfullscreen></iframe></div>
-  </div>
-
   <div id="groups"></div>
 
   <div class="card" id="feedback">
@@ -99,7 +93,7 @@ button.lang { border-color:rgba(255,255,255,.6); }
 const UI = {
   en: { title:"Guide", lead:"Every function of Auto Clicker - Auto Macro, grouped the same way as the buttons in the app. Tap a group, then a function.",
         support:"Support", privacy:"Privacy Policy", startTitle:"Getting started", what:"What it does", how:"How to add it", tip:"Tips", video:"Video",
-        free:"Free", pro:"Pro", newTitle:"What's new in 1.1.1", newText:"A step-by-step guide in the app, save Quick tap as a macro, a foldable Quick tap bar, new Tutorial button, Hindi, Portuguese and Filipino, and many fixes.", fbTitle:"Feedback", fbText:"Found a bug or want a function added? In the app open the menu and choose Feedback, or write to us directly:", other:"Tiếng Việt",
+        free:"Free", pro:"Pro", fbTitle:"Feedback", fbText:"Found a bug or want a function added? In the app open the menu and choose Feedback, or write to us directly:", other:"Tiếng Việt",
         start:[
           "Open the app and accept the terms. A short tour shows the two ways to use it, then a step-by-step guide walks you through your first macro. Open the guide again any time with <b>🎓 Tutorial</b>.",
           "Tap <b>⚡ Quick tap</b> or <b>Open Floating Editor</b> on the main screen. The first time, a sheet asks for two permissions: <b>Display over other apps</b> (keeps the floating bar on top of your app or game) and the <b>Accessibility service</b> (lets the app tap and swipe for you). Tap <b>Turn on</b> for each. On Samsung the service is under <i>Installed apps</i>.",
@@ -113,7 +107,7 @@ const UI = {
         ] },
   vi: { title:"Hướng dẫn", lead:"Mọi chức năng của Auto Clicker - Auto Macro, chia nhóm giống các nút trong app. Bấm vào nhóm, rồi bấm vào chức năng.",
         support:"Hỗ trợ", privacy:"Chính sách quyền riêng tư", startTitle:"Bắt đầu", what:"Chức năng", how:"Cách thêm", tip:"Mẹo", video:"Video",
-        free:"Miễn phí", pro:"Pro", newTitle:"Có gì mới ở 1.1.1", newText:"Hướng dẫn từng bước ngay trong app, lưu Bấm nhanh thành macro, thu gọn thanh Bấm nhanh, nút Hướng dẫn mới, thêm tiếng Hindi, Bồ Đào Nha, Filipino và nhiều bản sửa lỗi.", fbTitle:"Góp ý", fbText:"Gặp lỗi hoặc muốn thêm chức năng? Trong app mở menu và chọn Góp ý, hoặc viết thẳng cho chúng tôi:", other:"English",
+        free:"Miễn phí", pro:"Pro", fbTitle:"Góp ý", fbText:"Gặp lỗi hoặc muốn thêm chức năng? Trong app mở menu và chọn Góp ý, hoặc viết thẳng cho chúng tôi:", other:"English",
         start:[
           "Mở app và đồng ý điều khoản. Một phần giới thiệu ngắn chỉ hai cách dùng app, rồi hướng dẫn từng bước dắt bạn làm macro đầu tiên. Muốn xem lại thì bấm <b>🎓 Hướng dẫn nhanh</b>.",
           "Bấm <b>⚡ Quick tap</b> hoặc <b>Open Floating Editor</b> ở màn hình chính. Lần đầu, một bảng hỏi hai quyền: <b>Hiển thị trên ứng dụng khác</b> (giữ thanh nổi trên app hoặc game của bạn) và dịch vụ <b>Trợ năng</b> (để app chạm và vuốt thay bạn). Bấm <b>Turn on</b> ở từng dòng. Trên Samsung, dịch vụ nằm trong mục <i>Ứng dụng đã cài đặt</i>.",
@@ -132,7 +126,7 @@ const GROUPS = [
   { id:"click", icon:"👆", name:"Click", free:true, video:{en:"mlZrqcRuJhE", vi:"muwlVkQBxS0"},
     en:{ sum:"Tap one point on the screen.", how:["Tap <b>Click</b>.","Tap the point on the screen you want the macro to press. A numbered circle marks it; drag the circle to adjust."], tip:["Edit the step to change how long the press lasts (ms) or type exact X, Y.","<b>Random click ±</b> (Pro) shifts every tap by a few pixels so taps do not land on the exact same spot."] },
     vi:{ sum:"Chạm vào một điểm trên màn hình.", how:["Bấm <b>Click</b>.","Chạm vào điểm bạn muốn macro bấm. Một vòng tròn có số đánh dấu điểm đó; kéo vòng tròn để chỉnh."], tip:["Sửa bước để đổi thời gian nhấn (ms) hoặc gõ tọa độ X, Y chính xác.","<b>Random click ±</b> (Pro) lệch mỗi lần chạm vài điểm ảnh để không bấm trùng đúng một chỗ."] } },
-  { id:"long-click", icon:"✋", name:"Long", free:true, video:"_GocXEzoVXM",
+  { id:"long-click", icon:"✋", name:"Long", free:true, video:{en:"jmucafobOZc", vi:"FrshAaq5Deg"},
     en:{ sum:"Press and hold one point for a set time.", how:["Tap <b>Long</b>.","Tap the point to hold.","Edit the step to set how long to hold (ms)."], tip:["Use it for buttons that need holding, or to open context menus."] },
     vi:{ sum:"Nhấn giữ một điểm trong khoảng thời gian đã đặt.", how:["Bấm <b>Long</b>.","Chạm vào điểm cần giữ.","Sửa bước để đặt thời gian giữ (ms)."], tip:["Dùng cho nút cần nhấn giữ, hoặc để mở menu ngữ cảnh."] } },
   { id:"double-click", icon:"👆", name:"Double", free:true, video:{en:"DezwRA8Wo5A", vi:"NRMl-9-ouWI"},
@@ -152,7 +146,7 @@ const GROUPS = [
   { id:"wait", icon:"⏱️", name:"Wait", free:true, video:{en:"nulnj-eJoVk", vi:"nm6jDol-Ryo"},
     en:{ sum:"Pause for a fixed time.", how:["Tap <b>Wait</b>.","Enter the duration and choose the unit (ms, sec, min, hour)."], tip:["Put a Wait after a tap that opens a new screen, so the screen has time to load."] },
     vi:{ sum:"Chờ một khoảng thời gian cố định.", how:["Bấm <b>Wait</b>.","Nhập thời gian và chọn đơn vị (ms, giây, phút, giờ)."], tip:["Đặt Wait sau cú chạm mở màn hình mới, để màn hình kịp tải."] } },
-  { id:"random-wait", icon:"🎲", name:"Random Wait", video:"XTTuq5j9avY",
+  { id:"random-wait", icon:"🎲", name:"Random Wait", video:{en:"h1NHG9niBsE", vi:"CkbD54RCnD4"},
     en:{ sum:"Pause for a random time between two limits.", how:["Tap <b>Random Wait</b>.","Enter <b>From</b> and <b>To</b> and choose the unit."], tip:["Makes the rhythm of a macro less regular."] },
     vi:{ sum:"Chờ một khoảng thời gian ngẫu nhiên giữa hai mốc.", how:["Bấm <b>Random Wait</b>.","Nhập <b>From</b> và <b>To</b> rồi chọn đơn vị."], tip:["Làm nhịp chạy của macro bớt đều."] } },
   { id:"wait-until", icon:"🕐", name:"Wait Until", video:"jxbU3QXNQ9o",
@@ -206,7 +200,7 @@ const GROUPS = [
   { id:"loop", icon:"🔁", name:"Loop", free:true, video:"ZGt5-Lf6qoQ",
     en:{ sum:"Repeat the steps inside a number of times, or forever.", how:["Tap <b>Loop</b>.","Choose how to repeat: N times (0 = forever), as many times as a variable says, or until a variable meets a condition.","Add or drag steps between Loop and Loop End."], tip:["Leave an endless loop with Break, or stop the macro from the control bar."] },
     vi:{ sum:"Lặp các bước bên trong một số lần, hoặc mãi mãi.", how:["Bấm <b>Loop</b>.","Chọn cách lặp: N lần (0 = vô hạn), số lần theo giá trị một biến, hoặc lặp tới khi biến thỏa điều kiện.","Thêm hoặc kéo bước vào giữa Loop và Loop End."], tip:["Thoát vòng lặp vô hạn bằng Break, hoặc dừng macro từ thanh điều khiển."] } },
-  { id:"loop-time", icon:"⏳", name:"Loop Time", video:"nDX4iZuz5QM",
+  { id:"loop-time", icon:"⏳", name:"Loop Time", video:{en:"52FQfrJc67Q", vi:"ovZ65Db_3eM"},
     en:{ sum:"Repeat the steps inside for a set duration.", how:["Tap <b>Loop Time</b>.","Enter how long to keep repeating and choose the unit."], tip:["When the time is up, the current pass still runs to its end, then the loop exits."] },
     vi:{ sum:"Lặp các bước bên trong trong một khoảng thời gian.", how:["Bấm <b>Loop Time</b>.","Nhập thời gian lặp và chọn đơn vị."], tip:["Khi hết giờ, lượt đang chạy vẫn chạy hết rồi vòng lặp mới thoát."] } },
   { id:"break", icon:"⛔️", name:"Break", video:"xB37RDwif20",
@@ -268,8 +262,8 @@ function render() {
   document.getElementById("langBtn").textContent = t.other;
   document.getElementById("startList").innerHTML = t.start.map(s => "<li>" + s + "</li>").join("");
   const clips = lang === "en"
-    ? [["App tour: the main screen","CV8RIH3-g64"],["Change the app language","yu_UgcEEgQo"],["Use a gift code","v1HkcLmC9Ds"]]
-    : [["Đổi ngôn ngữ của app","L_cQT0XCMak"],["Cách nhập gift code","RRzScrtJGhA"]];
+    ? [["App tour: the main screen","CV8RIH3-g64"],["Change the app language","yu_UgcEEgQo"],["Use a gift code","v1HkcLmC9Ds"],["Delete, move, edit and copy steps","LVYLqEZifXQ"],["Choose a screen region","3yUfaeqYPoY"]]
+    : [["Đổi ngôn ngữ của app","L_cQT0XCMak"],["Cách nhập gift code","RRzScrtJGhA"],["Xóa, kéo, sửa và copy bước","FbsL8lCjRz8"],["Chọn vùng màn hình","6ufIzeam73I"]];
   document.getElementById("startVideos").innerHTML = t.video + ": " + clips.map(c => `<a href="https://youtube.com/shorts/${c[1]}" target="_blank" rel="noopener">${c[0]}</a>`).join(" · ");
   const open = new Set([...document.querySelectorAll("details[open]")].map(d => d.id));
   const box = document.getElementById("groups");
