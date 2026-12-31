@@ -95,7 +95,8 @@ button.lang { border-color:rgba(255,255,255,.6); }
   </header>
 
   <h1>Privacy Policy</h1>
-  <p class="muted">Auto Clicker - Auto Macro for Android · Effective 16 December 2026</p>
+  <p class="muted">Auto Clicker - Auto Macro for Android · Effective 31 December 2026</p>
+  <p>This policy describes version 1.1.3 and later. In earlier versions there was no "Privacy choices" menu: usage statistics were on, and ads could be personalized, unless the law in your region required your consent first. Update the app to get these choices.</p>
 
   <p>This policy explains what the Auto Clicker - Auto Macro app ("the app"), published by DatTech ("we"), does with information on your device.</p>
 
@@ -103,9 +104,10 @@ button.lang { border-color:rgba(255,255,255,.6); }
     <h2>Summary</h2>
     <ul>
       <li>The app has no account and we run no servers. We do not receive your macros, images, screen content or settings.</li>
-      <li>Everything you create is stored on your device.</li>
+      <li>Everything you create is stored on your device. Android copies it to a backup only if you turn that on in the app.</li>
       <li>The free version shows ads from Google AdMob, which collects some device data as described below.</li>
-      <li>The app sends anonymous usage statistics to Google Analytics for Firebase, and can show "Gifts &amp; news" notifications through Firebase Cloud Messaging, as described below.</li>
+      <li>Usage statistics and personalized ads are off until you turn them on. You can change both at any time in ⋮ → Privacy choices. In the European Economic Area, the United Kingdom and Switzerland, Google's consent message asks you instead.</li>
+      <li>The app can show "Gifts &amp; news" notifications through Firebase Cloud Messaging, as described below.</li>
     </ul>
   </div>
 
@@ -114,60 +116,80 @@ button.lang { border-color:rgba(255,255,255,.6); }
   <ul>
     <li>Macros and their steps, variables and run logs.</li>
     <li>Images you crop from the screen to use as search templates.</li>
-    <li>App settings, such as language and editor size.</li>
+    <li>App settings, such as language, text size and your privacy choices.</li>
   </ul>
-  <p>This data is not sent to us or to anyone else. It leaves your device only when you export a macro to a file and share that file yourself.</p>
+  <p>The app does not send this data to us. It leaves your device only in these cases:</p>
+  <ul>
+    <li><strong>Files you make:</strong> when you export a macro or use "Back up macros", the app writes a file where you choose to save it. What happens to that file is up to you.</li>
+    <li><strong>Android backup:</strong> when you turn on "Let Android back up this app" (⋮ → Settings → Macro). It is off by default. When it is on, and backup is on in your phone's settings, Android may copy your macros, template images, run logs and settings to your own Google account or to your new phone. Google handles that backup under your Google account; we never receive it. Your privacy choices are not part of that backup; after a restore the app asks you again.</li>
+  </ul>
+  <p>Before version 1.1.3 the app did not have this switch, so a backup that Android made with an earlier version may still be in your Google account. You manage those backups in your Google account, not in the app.</p>
 
   <h2>Accessibility Service</h2>
-  <p>The app uses the Android AccessibilityService API for one purpose: to perform the taps, long presses and swipes that you defined in your macros, on your behalf, in the apps you choose to automate.</p>
+  <p>The app uses the Android AccessibilityService API for two purposes, both only for the macros you set up:</p>
+  <ul>
+    <li>To perform the taps, long presses, swipes, text input and Back / Home / Recents presses that you defined, on your behalf, in the apps you choose to automate. To type text, the service looks for the input field that is in use.</li>
+    <li>To take pictures of the screen for the steps that find an image, text or a color, on Android 12 and newer. See "Reading the screen" below.</li>
+  </ul>
+  <p>How the service is limited:</p>
   <ul>
     <li>The service runs only after you enable it in Android settings, and you can disable it there at any time.</li>
     <li>The app does not use the service to collect or share personal or sensitive data, such as text you type, passwords or messages.</li>
-    <li>Nothing obtained through the service is sent off your device.</li>
+    <li>The app does not send anything obtained through the service to us or to anyone else. Template images you crop, and text or numbers a step reads into the run log, stay in the app's storage and leave your device only in the two cases listed above (files you make, and Android backup if you turn it on).</li>
   </ul>
 
-  <h2>Screen capture and text recognition</h2>
-  <p>When a macro contains steps that look at the screen (find an image, read text or a number), the app captures the screen using Android's screen capture permission, which you grant each time through the system dialog.</p>
+  <h2>Reading the screen and text recognition</h2>
+  <p>Some steps look at the screen: they find an image, read text or a number, or check a color. The app gets the picture in one of two ways:</p>
   <ul>
-    <li>Captured frames are processed in memory on your device and discarded. They are not saved unless you crop a template image yourself, and they are never uploaded.</li>
+    <li><strong>Android 12 and newer:</strong> with the Accessibility Service you turned on, after you agree when the app asks, without a screen sharing prompt. You can turn this off in ⋮ → Settings → Macro ("Read the screen with the Accessibility Service").</li>
+    <li><strong>Android 8 to 11, or when you turned that off, or when the service cannot take the picture:</strong> with Android's screen capture permission, which you grant through the system dialog.</li>
+  </ul>
+  <p>In both cases:</p>
+  <ul>
+    <li>Pictures of the screen are processed in memory on your device and discarded. They are not saved unless you crop a template image yourself, and the app never uploads them.</li>
+    <li>Text or numbers that a step reads can be kept in the macro's variables and in the run log on your device.</li>
     <li>Text is recognized on the device with Google ML Kit. The image is not sent to Google. ML Kit may send Google limited diagnostic and usage metrics about the library itself; see <a href="https://developers.google.com/ml-kit/terms">ML Kit Terms &amp; Privacy</a>.</li>
   </ul>
 
   <h2>Advertising (free version)</h2>
   <p>The free version shows ads provided by Google AdMob. To deliver and measure ads, Google may collect and process data such as your device's advertising ID, IP address, device and app information, and how you interact with ads.</p>
   <ul>
-    <li>Where required by law, the app asks for your consent before personalized ads are shown, and you can change your choice later from the app's menu (⋮ → Ad privacy options).</li>
+    <li>Ads are based on your interests only if you turn on "Personalized ads". It is off until you turn it on, and you can change it at any time in ⋮ → Privacy choices. With it off you still see ads, but they are not based on your interests.</li>
+    <li>In the European Economic Area, the United Kingdom and Switzerland, Google's consent message asks you instead. You can change that choice later in ⋮ → Ad privacy options.</li>
     <li>You can reset or delete your advertising ID in Android settings.</li>
     <li>How Google uses this data: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</li>
   </ul>
-  <p>The Pro upgrade removes ads.</p>
+  <p>Pro has no ads.</p>
 
   <h2>Usage statistics and notifications</h2>
-  <p><strong>Anonymous usage statistics.</strong> The app uses Google Analytics for Firebase to count how the app is used, so we can fix problems and decide what to improve.</p>
+  <p><strong>Usage statistics.</strong> If you turn on "Usage statistics", the app uses Google Analytics for Firebase to count how the app is used, so we can fix problems and decide what to improve.</p>
   <ul>
-    <li><strong>What is collected:</strong> simple events such as the app was opened, a macro was saved or run, the guide or tutorial was opened, an ad was shown or skipped, and a purchase button was tapped; the app language and version; whether you use the free or Pro version; and technical data that Google Analytics collects by itself, such as device model, Android version, country and an app-instance ID.</li>
-    <li><strong>What is never collected:</strong> your macros, their names or steps, coordinates, images, any text from your screen, or the names of the apps you automate.</li>
-    <li><strong>What it is used for:</strong> only to understand and improve the app. It is not used to identify you, and we do not sell it.</li>
-    <li><strong>Consent:</strong> where the law requires it, statistics are collected only after you agree in the consent dialog, and you can change your choice later from the app's menu (⋮ → Ad privacy options, shown where this applies).</li>
+    <li><strong>What is collected:</strong> simple events such as the app was opened, permissions were granted, a macro was saved or run (with the number of steps as a range, and whether it uses Pro functions), the type of the first step you add, the guide or tutorial was opened and how far you got, an ad was shown, skipped or watched, a trial or gift was started, a Pro plan was viewed, chosen or bought, and an app update was accepted; roughly how long ago the app was installed; the app language and version; whether you use the free version, a trial, Pro time, a gift or Pro; and technical data that Google Analytics collects by itself, such as device model, Android version, country and an app-instance ID.</li>
+    <li><strong>What is never collected:</strong> the contents of your macros, their names, coordinates, images, any text from your screen, or the names of the apps you automate.</li>
+    <li><strong>What it is used for:</strong> We use it only to understand and improve the app. We do not use it to identify you, and we do not sell it. If you also turn on "Personalized ads", Google Analytics may use your device's advertising ID, and Google may use this data to personalize ads.</li>
+    <li><strong>Your choice:</strong> usage statistics are off until you turn them on, and you can turn them off again at any time in ⋮ → Privacy choices. In the European Economic Area, the United Kingdom and Switzerland, Google's consent message asks you instead, and you can change that choice in ⋮ → Ad privacy options. The app works the same whatever you choose.</li>
     <li>How Google handles this data: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</li>
   </ul>
   <p><strong>"Gifts &amp; news" notifications.</strong> The app may show a notification when there is a gift or news. These are delivered through Firebase Cloud Messaging, which gives this installation of the app a messaging token so Google can deliver the notification to your device. We use the token only to send these notifications. You can turn them off at any time in Android notification settings ("Gifts &amp; news").</p>
+  <p><strong>News and gift codes.</strong> The app downloads small files from our website to show news and check gift codes. The website is hosted by GitHub, which sees your IP address as with any website visit. The app does not send your data with these requests.</p>
 
   <h2>Purchases</h2>
-  <p>The Pro upgrade is sold through Google Play. Payment is handled by Google; we do not receive your card or bank details. We can see an order ID and purchase status, which we use only to unlock Pro and to handle refunds.</p>
+  <p>Pro is sold through Google Play as a 1 month plan, a 1 year plan, or Forever (paid once). The 1 month and 1 year plans renew automatically until you cancel in Google Play, under Subscriptions. Payment is handled by Google; we do not receive your card or bank details. We can see an order ID and the status of the purchase or plan, which we use only to unlock Pro and to handle refunds. If usage statistics are on, Google Analytics may also record the purchase (product and price).</p>
 
   <h2>Other permissions</h2>
   <ul>
     <li><strong>Display over other apps:</strong> shows the floating controls and editor.</li>
-    <li><strong>Notifications:</strong> shows the status of a running macro.</li>
+    <li><strong>Notifications:</strong> shows that the Floating Editor is open or a macro is running. The app may also show a notification for an Alert step, when Pro is about to end or has ended, and when there is a gift or news. You can turn them off in Android notification settings.</li>
+    <li><strong>Installed apps:</strong> the app reads the list of apps on your device only so you can pick one for the steps that open or close an app. The list is not sent anywhere.</li>
     <li><strong>Storage (older Android versions only):</strong> saves and opens exported macro files.</li>
   </ul>
 
   <h2>Children</h2>
   <p>The app is not directed to children under 13, and we do not knowingly collect personal data from children.</p>
+  <p><strong>Age range from Google Play.</strong> When the app opens, it checks with Google Play whether a law that requires sharing your age range applies to you. If so, the app asks Google Play for your age range. The app uses the answer only on your device: once it receives the answer, it turns off usage statistics and personalized ads for users under 18, and shows no ads to users under 13. The app does not store the age range and does not send it to us, to advertisers or to anyone else. If no such law applies to you, the app does not ask for your age range.</p>
 
   <h2>Keeping and deleting data</h2>
-  <p>Your data stays on your device until you delete it. You can delete individual macros in the app, or remove everything by clearing the app's data or uninstalling the app. Since we hold no copy, there is nothing for us to delete on our side.</p>
+  <p>Your macros, images, logs and settings stay on your device until you delete them. You can delete individual macros in the app, or remove everything by clearing the app's data or uninstalling the app. We hold no copy of them, so there is nothing for us to delete on our side. Files you exported and backups in your Google account are yours to delete. Uninstalling the app does not cancel a Pro plan; cancel it in Google Play.</p>
 
   <h2>Changes to this policy</h2>
   <p>If the app changes in a way that affects your data, we will update this page and the effective date above.</p>
